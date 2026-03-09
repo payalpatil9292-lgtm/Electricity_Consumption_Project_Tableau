@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Electricity Consumption Analysis</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+
+
+body{
+background:#eef1ff;
+font-family:Segoe UI;
+}
+
+.navbar{
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hero{
+background:linear-gradient(120deg,#1e3c72,#2a5298);
+color:white;
+padding:90px;
+text-align:center;
+}
+
+.section-title{
+margin-top:70px;
+margin-bottom:30px;
+font-weight:bold;
+text-align:center;
+}
+
+.dashboard-card{
+
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+margin-bottom:60px;
+transition:0.3s;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-5px);
+box-shadow:0 20px 40px rgba(0,0,0,0.25);
+
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold">Electricity Analysis</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#d1">Dashboard 1</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#d2">Dashboard 2</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#d3">Dashboard 3</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/story">Story</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="/contact">Contact</a>
+</li>
+
+
+</ul>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1>Electricity Consumption During Covid-19</h1>
+<p>Interactive Tableau Data Visualization</p>
+
+</section>
+
+<div class="container">
+
+<!-- Dashboard 1 -->
+
+<h2 class="section-title" id="d1">Dashboard 1</h2>
+
+<div class="dashboard-card">
+
+<div class='tableauPlaceholder' id='viz1772973958883' style='position: relative'>
+
+<noscript>
+<a href='#'>
+<img alt='Dashboard 1' src='https://public.tableau.com/static/images/El/Electricity_Consumption_Covid19_Analysis/Dashboard1/1_rss.png'>
+</a>
+</noscript>
+
+<object class='tableauViz' style='display:none;'>
+
+<param name='host_url' value='https://public.tableau.com/' />
+<param name='embed_code_version' value='3' />
+<param name='name' value='Electricity_Consumption_Covid19_Analysis/Dashboard1' />
+<param name='tabs' value='no' />
+<param name='toolbar' value='yes' />
+
+</object>
+
+</div>
+
+</div>
+
+<!-- Dashboard 2 -->
+
+<h2 class="section-title" id="d2">Dashboard 2</h2>
+
+<div class="dashboard-card">
+
+<div class='tableauPlaceholder' id='viz1772974039759' style='position: relative'>
+
+<noscript>
+<a href='#'>
+<img alt='Dashboard 2' src='https://public.tableau.com/static/images/El/Electricity_Consumption_Covid19_Analysis/Dashboard2/1_rss.png'>
+</a>
+</noscript>
+
+<object class='tableauViz' style='display:none;'>
+
+<param name='host_url' value='https://public.tableau.com/' />
+<param name='embed_code_version' value='3' />
+<param name='name' value='Electricity_Consumption_Covid19_Analysis/Dashboard2' />
+<param name='tabs' value='no' />
+<param name='toolbar' value='yes' />
+
+</object>
+
+</div>
+
+</div>
+
+<!-- Dashboard 3 -->
+
+<h2 class="section-title" id="d3">Dashboard 3</h2>
+
+<div class="dashboard-card">
+
+<div class='tableauPlaceholder' id='viz1772974109341' style='position: relative'>
+
+<noscript>
+<a href='#'>
+<img alt='Dashboard 3' src='https://public.tableau.com/static/images/El/Electricity_Consumption_Covid19_Analysis/Dashboard3/1_rss.png'>
+</a>
+</noscript>
+
+<object class='tableauViz' style='display:none;'>
+
+<param name='host_url' value='https://public.tableau.com/' />
+<param name='embed_code_version' value='3' />
+<param name='name' value='Electricity_Consumption_Covid19_Analysis/Dashboard3' />
+<param name='tabs' value='no' />
+<param name='toolbar' value='yes' />
+
+</object>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Electricity Consumption Covid-19 Analysis Project
+
+</footer>
+
+
+<!-- Tableau Script -->
+
+<script src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+
+<script>
+
+function resizeViz(id,height){
+
+var divElement=document.getElementById(id);
+var vizElement=divElement.getElementsByTagName('object')[0];
+
+vizElement.style.width='100%';
+vizElement.style.height=height;
+
+}
+
+resizeViz('viz1772973958883','600px');
+resizeViz('viz1772974039759','600px');
+resizeViz('viz1772974109341','600px');
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
